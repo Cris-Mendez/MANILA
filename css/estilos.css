@@ -1,0 +1,22 @@
+@import url("base.css");
+
+/* Encabezado */
+@import url("header.css");
+
+
+
+/* Descripcion */
+
+@import url("descripcion.css");
+
+/* Galeria */
+
+@import url("galeria.css");
+
+/*footer*/
+
+@import url("plato.css");
+@import url("bebidas.css");
+@import url("formulario.css");
+@import url("juego.css");
+@import url("footer.css");

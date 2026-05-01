@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../img/iconoo.png">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <title>BEBIDAS°MANILA</title>
+</head>
+
+<body>
+
+  <header>
+    <section class="banner">
+      <div class="logo-div">
+        <img src="../img/iconoo.png" class="logo">
+      </div>
+
+      <nav class="menu">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../paginas/comidas.html">Comidas</a></li>
+          <li><a href="../paginas/bebidas.html">Bebidas</a></li>
+          <li><a href="../paginas/juego.html">Juego</a></li>
+          <li><a href="formulario.html">Reserva</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="textos-header">
+      <h1>M A N I L A</h1>
+      <p></p>
+    </section>
+
+    <div class="onda-header">
+      <svg viewBox="0 0 500 150" preserveAspectRatio="none">
+        <path d="M0.00,85.38 C149.99,150.00 352.33,-49.98 500.87,125.83 L500.00,152.47 L-2.62,149.52 Z"></path>
+      </svg>
+    </div>
+  </header>
+
+  <section class="contenedor">
+    <div class="contenedor-bebida">
+      <h2 class="titulo6">🍸 B E B I D A S</h2>
+      <br><br>
+
+      <label class="titulo5" for="buscarNombre">Búsqueda por Nombre:</label><br>
+      <input type="text" id="buscarNombre">
+      <button class="boton4" onclick="filtrarPorNombre()">Buscar</button>
+      <br>
+
+      <label class="titulo5" for="buscarIngrediente">Búsqueda por ingrediente:</label><br>
+      <input type="text" id="buscarIngrediente">
+      <button class="boton4" onclick="filtrarPorIngrediente()">Buscar</button>
+      <br>
+
+      <label class="titulo5" for="filtrarTipo">Tipo:</label><br>
+      <select class="titulo5" id="filtrarTipo">
+        <option value="Alcoholic">Alcohólicas</option>
+        <option value="Non_Alcoholic">Sin Alcohol</option>
+      </select>
+      <button class="boton4" onclick="filtrarPorTipo()">✔</button>
+      <br>
+
+      <label class="titulo5" for="filtrarCategoria">Categoría:</label><br>
+      <select id="filtrarCategoria">
+        <option value="Ordinary_Drink">Bebida Ordinaria</option>
+        <option value="Cocktail">Cóctel</option>
+      </select>
+      <button class="boton4" onclick="filtrarPorCategoria()">✔</button>
+
+    </div>
+  </section>
+
+  <!-- Loader -->
+  <div id="loader"></div>
+
+  <!-- Contenedor donde se muestran los resultados -->
+  <section id="resultados"></section>
+
+  <footer>
+    <div class="contenedor-footer">
+      <div class="content-foo">
+        <h4>Horario</h4>
+        <p>Mañana, Tarde, Noche</p>
+      </div>
+      <div class="content-foo">
+        <h4>Contacto</h4>
+        <p>312-123-4567</p>
+      </div>
+      <div class="content-foo">
+        <h4>Dirección</h4>
+        <p>Calle Palma Azul, #123 Playa Brisas, Isla del Coral Caribe</p>
+      </div>
+    </div>
+    <h2 class="titulo-final">&copy; MANILA</h2>
+  </footer>
+
+  <script src="../js/bebidasapi.js"></script>
+
+</body>
+
+</html>

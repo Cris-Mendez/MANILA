@@ -1,0 +1,66 @@
+.titulo3 {
+    margin-top: 10px;
+    margin-left: 25%;
+}
+
+.contenedor-juego {
+    display: flex;
+}
+
+.app {
+    display: flex;
+    width: 100px;
+    max-width: 11000px;
+    min-width: 30%;
+    margin-left: 26%;
+    margin-top: 20px;
+    width: 650px;
+    flex-wrap: wrap;
+    perspective: 1000px;
+}
+
+.card {
+    height: 150px;
+    width: 150px;
+    border: 1px solid #000000;
+    transform-style: preserve-3d;
+    transition: .7s;
+}
+
+.sides {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    font-size: 5em;
+    display: grid;
+    place-items: center;
+    backface-visibility: hidden;
+}
+
+.front {
+    background-color: rgba(246, 250, 4, 0.575);
+}
+
+.back {
+    background-color: rgb(228, 222, 227);
+    transform: rotateY(180deg);
+}
+
+.btn {
+    border-radius: 5px;
+    box-shadow: 5px 13px 37px #2e2e2e;
+    font-family: "open sans";
+    display: flex;
+    margin-left: 45%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 1em 1.5em;
+    color: #ffffff;
+    background-color: rgb(104, 104, 100);
+    outline: none;
+    border: none;
+}
+
+.rotate {
+    transform: rotateY(180deg);
+}

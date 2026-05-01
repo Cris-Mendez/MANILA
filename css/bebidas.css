@@ -1,0 +1,95 @@
+.contenedor-bebida {
+    background-color: #e6db429f;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 13px 37px #2e2e2e;
+    text-align: center;
+    width: 500px;
+    margin: 0 auto;
+}
+
+.titulo6 {
+    font-family: "open sans";
+    font-size: 24px;
+    color: #333;
+}
+
+.titulo5 {
+    font-family: "open sans";
+    font-size: 16px;
+    color: #000000;
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #333131;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: "open sans";
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #333131;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+button.boton4 {
+    margin-bottom: 5px;
+    background-color: #52514b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button.boton4:hover {
+    background-color: #d4d3a6;
+}
+
+h2.titulo6::after {
+    content: "🍸";
+    margin-left: 5px;
+    font-size: 24px;
+}
+
+#resultados {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.bebida {
+    width: 300px;
+    padding: 20px;
+    margin: 10px;
+    background-color: #e7db30b0;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.bebida h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.bebida img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.bebida p {
+    font-size: 14px;
+}
