@@ -1,22 +1,51 @@
+/* ==========================================================================
+   IMPORTACIÓN DE ESTILOS BASE
+   Contiene configuraciones globales como tipografía, colores y resets
+   ========================================================================== */
 @import url("base.css");
 
-/* Encabezado */
+
+/* ==========================================================================
+   SECCIÓN: ENCABEZADO
+   Estilos relacionados con la barra superior, logo y navegación principal
+   ========================================================================== */
 @import url("header.css");
 
 
-
-/* Descripcion */
-
+/* ==========================================================================
+   SECCIÓN: DESCRIPCIÓN
+   Define la presentación de textos descriptivos del sitio
+   ========================================================================== */
 @import url("descripcion.css");
 
-/* Galeria */
 
+/* ==========================================================================
+   SECCIÓN: GALERÍA
+   Estilos para la visualización de imágenes o productos en formato de galería
+   ========================================================================== */
 @import url("galeria.css");
 
-/*footer*/
 
+/* ==========================================================================
+   SECCIONES DE CONTENIDO ESPECÍFICO
+   Incluye estilos para categorías o módulos particulares del sitio
+   ========================================================================== */
+
+/* Platos */
 @import url("plato.css");
+
+/* Bebidas */
 @import url("bebidas.css");
+
+/* Formulario (contacto, registro, etc.) */
 @import url("formulario.css");
+
+/* Juego o sección interactiva */
 @import url("juego.css");
+
+
+/* ==========================================================================
+   SECCIÓN: PIE DE PÁGINA
+   Estilos del footer del sitio web
+   ========================================================================== */
 @import url("footer.css");
